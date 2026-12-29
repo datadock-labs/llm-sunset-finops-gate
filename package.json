@@ -1,0 +1,54 @@
+{
+  "name": "@datadock-labs/llm-sunset-finops-gate",
+  "version": "1.0.0",
+  "description": "Offline LLM model retirement/sunset & AI token FinOps cost-control gate across OpenAI, Anthropic, Google Gemini, AWS Bedrock & Azure OpenAI. Zero deps, zero egress.",
+  "type": "module",
+  "license": "MIT",
+  "author": "DataDock Labs",
+  "engines": {
+    "node": ">=18"
+  },
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "bin": {
+    "llm-finops-gate": "./bin/cli.mjs"
+  },
+  "files": [
+    "bin",
+    "src",
+    "action.yml",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "llm",
+    "finops",
+    "focus",
+    "model-sunset",
+    "deprecation",
+    "openai",
+    "anthropic",
+    "gemini",
+    "bedrock",
+    "azure-openai",
+    "token-budget",
+    "sarif",
+    "github-action",
+    "zero-dependencies"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/datadock-labs/llm-sunset-finops-gate.git"
+  },
+  "homepage": "https://datadock-labs.github.io/",
+  "bugs": {
+    "url": "https://datadock-labs.github.io/support.html"
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}
